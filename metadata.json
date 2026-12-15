@@ -1,0 +1,6 @@
+{
+  "name": "EduMitra AI",
+  "description": "Your Personal Multilingual Learning Assistant powered by Sarvam AI — helping Indian college students learn complex subjects via AI tutoring, voice interaction, smart notes, document OCR, translation, and quizzes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
